@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FF TOPUP BD — Diamond Store</title>
+<style>
+:root{--bg:#090d18;--panel:#121a2b;--panel2:#18243a;--gold:#ffc247;--orange:#ff7a24;--muted:#9eabc1;--line:#293750;--green:#31d69a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#26334d 0,transparent 32%),var(--bg);color:#f5f7fb;font-family:Arial,"Noto Sans Bengali",sans-serif}
+header{position:sticky;top:0;z-index:5;background:#0a1020ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{max-width:1120px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:21px;font-weight:900;letter-spacing:.5px}.logo b{color:var(--gold)}.nav small{color:var(--muted)}
+button{cursor:pointer;border:0;font-weight:800;border-radius:10px;padding:12px 16px;background:linear-gradient(120deg,var(--gold),var(--orange));color:#17110a}
+.wrap{max-width:1120px;margin:auto;padding:28px 20px 60px}
+.hero{border:1px solid #42506a;border-radius:22px;padding:34px;background:linear-gradient(110deg,#182640,#281b32 70%,#41221d);position:relative;overflow:hidden}
+.hero:after{content:"💎";position:absolute;right:7%;top:15px;font-size:100px;opacity:.18;transform:rotate(-15deg)}
+.tag{color:var(--gold);font-weight:900;font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(30px,5vw,52px);margin:12px 0}.hero p{color:#c2ccdc;max-width:560px;line-height:1.6}.hero button{margin-top:12px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.stat{background:#0d1525a8;border:1px solid #46516a;border-radius:10px;padding:10px 14px;color:#d8dfeb;font-size:13px}
+.section{margin-top:30px}.section h2{font-size:22px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;margin-bottom:17px}
+.layout{display:grid;grid-template-columns:1.35fr .85fr;gap:20px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:20px}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.package{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:16px 10px;text-align:center;cursor:pointer;transition:.18s}
+.package:hover,.package.active{border-color:var(--gold);background:#2a2a32;transform:translateY(-2px);box-shadow:0 0 0 1px #ffc24744}
+.diamond{font-size:25px}.qty{font-size:18px;font-weight:900;margin:7px 0}.price{color:var(--gold);font-weight:900}.popular{font-size:10px;color:#17110a;background:var(--gold);padding:4px 7px;border-radius:20px;display:inline-block;margin-bottom:7px}
+label{display:block;font-size:13px;font-weight:700;margin:15px 0 7px}input,select{width:100%;padding:13px;background:#0b1220;border:1px solid #35445e;border-radius:10px;color:white;font-size:15px;outline:none}input:focus,select:focus{border-color:var(--gold)}
+.payments{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.pay{padding:12px 5px;text-align:center;background:#0c1423;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:13px}.pay.active{border-color:var(--gold);color:var(--gold)}
+.summary{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);color:#c6d0df;font-size:14px}.summary strong{color:white}.total{font-size:22px;color:var(--gold);font-weight:900}
+.full{width:100%;margin-top:16px;padding:15px;font-size:15px}
+.notice{font-size:12px;color:#ffcf81;line-height:1.5;margin-top:12px}
+.orders{margin-top:20px}.order{padding:13px;background:#0d1525;border:1px solid var(--line);border-radius:10px;margin-top:9px;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.status{color:var(--gold);font-weight:800}
+footer{text-align:center;color:#7e8ba3;padding:25px;font-size:12px;border-top:1px solid var(--line)}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1b2c40;border:1px solid #526681;border-radius:12px;padding:13px 18px;display:none;z-index:10;box-shadow:0 10px 30px #0008}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.packages{grid-template-columns:repeat(2,1fr)}.hero{padding:25px 20px}.hero:after{right:0;font-size:75px}.nav{padding:13px}.logo{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">💎 FF <b>TOPUP BD</b></div><small>FAST • SAFE • EASY</small><button onclick="document.getElementById('topup').scrollIntoView({behavior:'smooth'})">TOP UP NOW</button></div></header>
+<main class="wrap">
+<section class="hero"><div class="tag">BANGLADESH DIAMOND STORE</div><h1>Free Fire Diamond<br><span style="color:var(--gold)">Top-Up Center</span></h1><p>আপনার Free Fire Player ID দিয়ে পছন্দের Diamond Package নির্বাচন করুন। সহজ অর্ডার, পরিষ্কার মূল্য এবং অর্ডার ট্র্যাকিং—সব এক জায়গায়।</p><button onclick="document.getElementById('topup').scrollIntoView({behavior:'smooth'})">✨ শুরু করুন</button><div class="stats"><div class="stat">⚡ Quick Order</div><div class="stat">🔒 Demo Checkout</div><div class="stat">📱 Mobile Friendly</div></div></section>
+<section class="section" id="topup"><h2>💎 Diamond Package নির্বাচন করুন</h2><div class="sub">আপনার পছন্দের প্যাকেজে ক্লিক করুন</div>
+<div class="layout"><div class="panel"><div class="packages" id="packages"></div>
+<label for="uid">Free Fire Player UID</label><input id="uid" inputmode="numeric" placeholder="আপনার Player UID লিখুন">
+<label for="server">Server</label><select id="server"><option value="Bangladesh">Bangladesh</option><option value="Other">Other / Global</option></select>
+<label>Payment Method</label><div class="payments"><div class="pay active" data-pay="bKash" onclick="choosePay(this)">🩷 bKash</div><div class="pay" data-pay="Nagad" onclick="choosePay(this)">🟠 Nagad</div><div class="pay" data-pay="Rocket" onclick="choosePay(this)">🟣 Rocket</div></div>
+<label for="phone">আপনার পেমেন্ট নম্বর (Demo)</label><input id="phone" inputmode="tel" placeholder="01XXXXXXXXX">
+<button class="full" onclick="placeOrder()">অর্ডার কনফার্ম করুন →</button><div class="notice">⚠️ এটি শুধুমাত্র প্রদর্শনের জন্য তৈরি Demo। কোনো আসল Diamond পাঠানো হবে না এবং কোনো পেমেন্ট নেওয়া হবে না।</div></div>
+<aside class="panel"><h2 style="margin-top:0">🧾 Order Summary</h2><div class="summary"><span>Package</span><strong id="sumPackage">নির্বাচন করুন</strong></div><div class="summary"><span>Player UID</span><strong id="sumUid">—</strong></div><div class="summary"><span>Payment</span><strong id="sumPay">bKash</strong></div><div class="summary"><span>Delivery</span><strong>Demo only</strong></div><div style="padding-top:18px"><div class="sub">সর্বমোট মূল্য</div><div class="total" id="sumPrice">৳ 0</div></div><div class="orders"><h3>📦 Demo Order History</h3><div id="orders"><div class="sub">এখনো কোনো অর্ডার করা হয়নি।</div></div></div></aside></div></section>
+</main><footer>© 2026 FF TOPUP BD • Unofficial demo website. Not affiliated with Garena or Free Fire.</footer><div id="toast"></div>
+<script>
+const items=[{d:25,p:25},{d:50,p:45},{d:115,p:95},{d:240,p:190},{d:355,p:280},{d:610,p:470},{d:1240,p:930},{d:2530,p:1850},{d:410,p:320}].slice(0,8);
+let selected=2,payment='bKash',orders=[];
+const packages=document.getElementById('packages');
+packages.innerHTML=items.map((x,i)=>`<div class="package ${i===selected?'active':''}" onclick="selectPackage(${i})"><div class="diamond">💎</div><div class="qty">${x.d} Diamonds</div><div class="price">৳ ${x.p}</div></div>`).join('');
+function selectPackage(i){selected=i;document.querySelectorAll('.package').forEach((e,n)=>e.classList.toggle('active',i===n));updateSummary()}
+function choosePay(el){document.querySelectorAll('.pay').forEach(e=>e.classList.remove('active'));el.classList.add('active');payment=el.dataset.pay;updateSummary()}
+function updateSummary(){let x=items[selected];document.getElementById('sumPackage').textContent=x.d+' Diamonds';document.getElementById('sumPrice').textContent='৳ '+x.p;document.getElementById('sumPay').textContent=payment;document.getElementById('sumUid').textContent=document.getElementById('uid').value||'—'}
+document.getElementById('uid').addEventListener('input',updateSummary);
+function toast(t){let e=document.getElementById('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2800)}
+function placeOrder(){let uid=document.getElementById('uid').value.trim(),phone=document.getElementById('phone').value.trim();if(!/^\d{6,15}$/.test(uid)){toast('সঠিক Player UID লিখুন (৬–১৫ সংখ্যা)।');return}if(!/^01\d{9}$/.test(phone)){toast('একটি সঠিক Demo মোবাইল নম্বর লিখুন।');return}let x=items[selected],id='FF'+Math.floor(100000+Math.random()*900000);orders.unshift({id,uid,diamonds:x.d,price:x.p,payment});document.getElementById('orders').innerHTML=orders.map(o=>`<div class="order"><span><b>${o.id}</b><br>${o.diamonds} Diamonds • UID ${o.uid}</span><span class="status">Demo Pending<br>৳ ${o.price}</span></div>`).join('');toast('Demo Order তৈরি হয়েছে: '+id);updateSummary()}
+updateSummary();
+</script>
+</body></html>
